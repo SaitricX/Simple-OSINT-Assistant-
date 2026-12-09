@@ -141,3 +141,4 @@ models/                      local model (Git LFS)
 
 - Model: `Josiefied-Qwen2.5-1.5B` · Embeddings: `BAAI/bge-small-en-v1.5`
 - Retrieval: ChromaDB · Generation: MLX · Tool data: `onionbag2/osint-tools`
+- AI tools were used throughout development to support implementation, debugging, and research.
