@@ -4,3 +4,14 @@
 *.tmp
 dist/
 build/
+
+# Python
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Hugging Face download caches inside model/data dirs
+.cache/
+
+# Generated artifacts
+data/embeddings/

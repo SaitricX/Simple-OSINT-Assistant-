@@ -1,0 +1,19 @@
+# Core retrieval + generation (macOS / Apple silicon for mlx-lm)
+chromadb==1.5.9
+sentence-transformers==5.7.0
+transformers==5.27.0
+torch==2.15.0
+numpy==2.4.6
+
+# Local model inference (Apple silicon only — swap for transformers elsewhere)
+mlx==0.32.5
+mlx-lm==0.32.2
+
+# Document ingestion
+pypdf==7.3.0
+
+# Optional FAISS path (scripts/embed.py, scripts/retrieve.py)
+faiss-cpu==1.16.1
+
+# Model downloads from the Hub
+huggingface_hub==2.6.0
